@@ -1,0 +1,4 @@
+openai-agents
+litellm
+resend
+python-dotenv
